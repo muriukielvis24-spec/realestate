@@ -1,0 +1,112 @@
+## 🏠 Home Unik – Real Estate Web App
+
+## 📌 Project Overview
+
+**Home Unik** is a single-page real estate web application built using **HTML, CSS, and JavaScript**.
+The app allows users to explore different types of properties and search for houses based on keywords and property type.
+
+This project demonstrates **DOM manipulation, event handling, and dynamic data display** to create an interactive and user-friendly experience.
+
+---
+
+## 🚀 Features
+
+### 🔍 Search Functionality
+
+* Search properties by:
+
+  * Name
+  * Location
+  * Property type
+* Displays matching results instantly
+* Shows message when no results are found
+
+### 🏠 Featured Properties
+
+* Dynamically generated using JavaScript
+* Includes:
+
+  * Property image
+  * Name
+  * Location
+  * Price
+
+### 🧭 Navigation & UI
+
+* Clean navigation bar
+* Hero section with call-to-action buttons
+* Property type categories with icons
+
+### 🎨 User Experience
+
+* Responsive layout
+* Card-based design for properties
+* Hover effects and clean styling
+
+---
+
+## 🛠️ Technologies Used
+
+* **HTML** – Structure of the webpage
+* **CSS** – Styling and layout
+* **JavaScript** – Functionality and interactivity
+* **Font Awesome** – Icons
+
+---
+
+## 📂 Project Structure
+
+```id="a3f2bc"
+home-unik/
+│── index.html
+│── style.css
+│── script.js
+│── images/
+│    ├── house-bg.jpg
+│    ├── house1.jpg
+│    ├── house2.jpg
+│    ├── house3.jpg
+```
+
+---
+
+## ⚙️ How It Works
+
+1. The page loads and displays all properties.
+2. The user enters a keyword or selects a property type.
+3. When the search button is clicked:
+
+   * JavaScript filters the property list
+   * The DOM updates dynamically
+   * Matching properties are displayed
+
+---
+
+## 🧠 Key Concepts Demonstrated
+
+* DOM Manipulation (`innerHTML`)
+* Event Handling (`onclick`)
+* Array filtering (`filter()`)
+* Dynamic rendering of UI components
+
+---
+
+## 🧪 Future Improvements
+
+* Add budget-based filtering (e.g., 40% of income)
+* Include more property details (bedrooms, bathrooms)
+* Add user authentication (login/signup)
+* Connect to a real database (Firebase)
+* Improve mobile responsiveness
+
+---
+
+## 👨‍💻 Author
+
+**Your Name Here**
+
+---
+
+## 📄 License
+
+This project is for educational purposes and free to use.
